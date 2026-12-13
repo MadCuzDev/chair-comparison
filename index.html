@@ -1,7 +1,7 @@
 <!doctype html><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Office chairs • Canadian comparison</title>
-<script>(function(){var saved;try{saved=localStorage.getItem('chair-comparison-theme')}catch(e){}document.documentElement.dataset.theme=['light','dark','sepia'].includes(saved)?saved:matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';})();</script>
+<script>(function(){var saved;try{saved=localStorage.getItem('chair-comparison-theme')}catch(e){}document.documentElement.dataset.theme=['light','dark','sepia','graphite','forest','lavender','espresso','rose'].includes(saved)?saved:matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';})();</script>
 <style>
-/* Warm palettes: light, dark and sepia */
+/* Eight selectable color palettes */
 :root{
  color-scheme:light;
  --page:#faf5ef;--surface:#fffdf9;--stripe:#f7eee4;--hover:#ffead4;
@@ -28,6 +28,31 @@
  --button:#a4491c;--button-text:#fff;--focus:#a34817;--shadow:#68462230;
  --score1:#efc7b9;--score1-text:#792b23;--score2:#f5d3a4;--score2-text:#79420d;
  --score3:#e5d6bf;--score3-text:#55402e;--score4:#d9e1b8;--score4-text:#37551f;--score5:#c1d9a2;--score5-text:#294917;
+}
+:root[data-theme="graphite"]{
+ color-scheme:dark;
+ --page:#111111;--surface:#1b1b1b;--stripe:#242424;--hover:#333333;--text:#eeeeee;--muted:#b9b9b9;--accent:#ffb86b;--border:#383838;--control:#242424;--control-border:#626262;--heading:#343434;--heading-text:#ffffff;--button:#9d4b19;--button-text:#ffffff;--focus:#ffb86b;--shadow:#0006;
+ --score1:#542e2e;--score1-text:#ffd6cf;--score2:#533d26;--score2-text:#ffe1ad;--score3:#363636;--score3-text:#ededed;--score4:#34472c;--score4-text:#daefbf;--score5:#275037;--score5-text:#c5f5d3;
+}
+:root[data-theme="forest"]{
+ color-scheme:dark;
+ --page:#121a15;--surface:#1b271f;--stripe:#243228;--hover:#304134;--text:#e5eee4;--muted:#b7cbb9;--accent:#a9d5a4;--border:#394c3e;--control:#25342a;--control-border:#617963;--heading:#304b34;--heading-text:#f0faec;--button:#416b43;--button-text:#ffffff;--focus:#b6e2a9;--shadow:#0006;
+ --score1:#54302c;--score1-text:#ffd4c9;--score2:#554327;--score2-text:#ffe4b0;--score3:#39443b;--score3-text:#e1e9de;--score4:#395330;--score4-text:#dcf0bc;--score5:#285939;--score5-text:#cbf7d4;
+}
+:root[data-theme="lavender"]{
+ color-scheme:light;
+ --page:#f5f0f8;--surface:#fdfaff;--stripe:#eee6f4;--hover:#e9daf4;--text:#35263e;--muted:#6e587b;--accent:#713c8e;--border:#d9c9e2;--control:#fdfaff;--control-border:#baa5c8;--heading:#65407c;--heading-text:#fffaff;--button:#75488a;--button-text:#ffffff;--focus:#713c8e;--shadow:#45305225;
+ --score1:#f7d9de;--score1-text:#852f3a;--score2:#f8e4c5;--score2-text:#774815;--score3:#e8dfef;--score3-text:#574663;--score4:#e2ebce;--score4-text:#3c5824;--score5:#cce6c0;--score5-text:#294c24;
+}
+:root[data-theme="espresso"]{
+ color-scheme:dark;
+ --page:#211510;--surface:#2c1d16;--stripe:#36251c;--hover:#493024;--text:#f4e5d4;--muted:#cdb29a;--accent:#ffb779;--border:#513a2d;--control:#38271e;--control-border:#785742;--heading:#713b20;--heading-text:#fff4e5;--button:#a44d23;--button-text:#ffffff;--focus:#ffb779;--shadow:#0006;
+ --score1:#622f2b;--score1-text:#ffd4ca;--score2:#604121;--score2-text:#ffe1ae;--score3:#49372d;--score3-text:#f0e0d0;--score4:#3d4828;--score4-text:#e1edbb;--score5:#32502b;--score5-text:#d0f1be;
+}
+:root[data-theme="rose"]{
+ color-scheme:light;
+ --page:#faf0f0;--surface:#fffafb;--stripe:#f5e5e7;--hover:#f9dce1;--text:#422a30;--muted:#795961;--accent:#9c3b52;--border:#e6cbd1;--control:#fffafb;--control-border:#caa9b0;--heading:#893b50;--heading-text:#fff6f8;--button:#a43e55;--button-text:#ffffff;--focus:#9c3b52;--shadow:#5a293425;
+ --score1:#f5cdd3;--score1-text:#822935;--score2:#f9e1c4;--score2-text:#804611;--score3:#ecdee2;--score3-text:#5c444b;--score4:#e3ebcf;--score4-text:#3d5724;--score5:#cfe7bf;--score5-text:#294c24;
 }
 *{box-sizing:border-box}
 body{margin:2vw;font:15px/1.45 system-ui;background:var(--page);color:var(--text)}
@@ -73,7 +98,7 @@ label input[type=checkbox]{width:auto;accent-color:var(--accent)}
 :focus-visible{outline:2px solid var(--focus);outline-offset:2px}
 @media(max-width:600px){body{margin:12px}.page-header{gap:8px}.theme-picker{margin-left:auto}.page-header h1{margin-bottom:0}}
 </style>
-<header class="page-header"><div><b class="eyebrow">CANADA &nbsp; / &nbsp; OFFICE SEATING &nbsp; • &nbsp; 12 DEC 2026</b><h1>57 office chairs and configurations</h1></div><label class="theme-picker" for="theme-select">Theme <select id="theme-select" aria-label="Color theme"><option value="light">Light</option><option value="dark">Dark</option><option value="sepia">Sepia</option></select></label></header>
+<header class="page-header"><div><b class="eyebrow">CANADA &nbsp; / &nbsp; OFFICE SEATING &nbsp; • &nbsp; 12 DEC 2026</b><h1>57 office chairs and configurations</h1></div><label class="theme-picker" for="theme-select">Theme <select id="theme-select" aria-label="Color theme"><option value="light">Light</option><option value="dark">Dark</option><option value="sepia">Sepia</option><option value="graphite">Graphite</option><option value="forest">Forest</option><option value="lavender">Lavender</option><option value="espresso">Espresso</option><option value="rose">Rose</option></select></label></header>
 <details><summary>Warranty notes for long days</summary><p>Terms are in years for new purchases unless stated. An asterisk flags model, component or usage limits. Check daily hours, proof of purchase and regional eligibility before buying. General Global terms apply to commercial seating. Hinomi’s Canadian policy and advertised maximum terms differ, so confirm your model and registration. Used or refurbished coverage depends on the seller. Aftermarket headrests have separate terms.</p></details><details><summary>Scoring, prices and adjustable weights</summary>
 <p>These are subjective estimates of fit, not measurements. 5 is a strong match and 1 is a poor match. Unverified attributes generally receive a neutral 3. Fit is the weighted mean multiplied by 20. Scores can tie. A few points are not meaningful. Change any weights below. The table normalizes them automatically.</p>
 <div id=weights></div>
@@ -103,7 +128,7 @@ $('reset').onclick=()=>{document.querySelectorAll('nav input,nav select').forEac
 $('lib').onclick=()=>{$('reset').onclick();$('q').value='LiberNovo';draw()};
 
 const themeSelect=$('theme-select'), themeMedia=matchMedia('(prefers-color-scheme: dark)');
-const themeOptions=['light','dark','sepia'];
+const themeOptions=['light','dark','sepia','graphite','forest','lavender','espresso','rose'];
 let selectedTheme;try{selectedTheme=localStorage.getItem('chair-comparison-theme')}catch(e){}
 function applyTheme(theme){document.documentElement.dataset.theme=theme;themeSelect.value=theme;}
 applyTheme(themeOptions.includes(selectedTheme)?selectedTheme:(themeMedia.matches?'dark':'light'));
